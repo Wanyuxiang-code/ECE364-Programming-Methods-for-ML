@@ -12,3 +12,10 @@ wheels/
 
 # TensorBoard logs
 **/runs/
+
+# Data files (too large for GitHub)
+**/data/
+**/.data/
+**/.\data/
+*.tar.gz
+cifar-10-python.tar.gz
