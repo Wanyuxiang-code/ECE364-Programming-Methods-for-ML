@@ -22,6 +22,11 @@ To add a new library (e.g., `requests`):
 uv add requests
 ```
 
+To add PyTorch (works great on Mac with MPS):
+```bash
+uv add torch torchvision
+```
+
 To add a development tool (e.g., `pytest`):
 ```bash
 uv add --dev pytest
