@@ -43,3 +43,7 @@ test.py
 
 # ----- 课程项目（若需要追踪请删除此行） -----
 course_project/
+
+.DS_Store
+CS441_project/
+data_mnist/
